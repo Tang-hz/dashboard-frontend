@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.playwright-mcp/
+test-results/
+*.local
+.DS_Store
